@@ -37,7 +37,8 @@ The ER diagram represents:
 - One-to-many relationship between **Orders and Order Items**
 - One-to-many relationship between **Products and Order Items**
 
-*(ER diagram image included in the repository)*
+   ![ER Diagram](https://github.com/user-attachments/assets/da79e25c-2655-4d51-b707-c7aae146873c)
+
 
 ---
 
@@ -141,4 +142,12 @@ Aspiring Data Analyst | SQL | Power BI
 
 
 
- ------POWER BI DASHBOARD------
+ ------COMMERCE SALES POWER BI DASHBOARD------
+
+
+
+
+          ![Commerce sales dashboard](https://github.com/user-attachments/assets/253f0e9d-bf5f-453a-9bea-101bf5507318)
+
+
+             
