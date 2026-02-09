@@ -89,6 +89,7 @@ The ER diagram represents:
 
 The data model follows a **Star Schema** for optimized performance.
 
+![Commerce sales dashboard](https://github.com/user-attachments/assets/a778b6e2-d9ee-4bb4-908a-7fd30567bd51)
 
 
 ---
@@ -142,13 +143,7 @@ Aspiring Data Analyst | SQL | Power BI
 
 
 
- ------COMMERCE SALES POWER BI DASHBOARD------
 
-
-
-
-
-    ![IMAGE ALT](C:\Users\Manju Bhargavi\OneDrive\Desktop\Commerce sales dashboard.jpeg)
 
 
              
