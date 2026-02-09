@@ -68,7 +68,7 @@ The ER diagram represents:
 ---
 
 ## 📊 Power BI Dashboard
-The interactive Power BI dashboard includes:
+
 
 ### 🔹 KPIs
 - Total Sales  
@@ -89,7 +89,7 @@ The interactive Power BI dashboard includes:
 
 The data model follows a **Star Schema** for optimized performance.
 
-*(Dashboard output image included in the repository)*
+
 
 ---
 
@@ -147,7 +147,6 @@ Aspiring Data Analyst | SQL | Power BI
 
 
 
-          ![Commerce sales dashboard](https://github.com/user-attachments/assets/253f0e9d-bf5f-453a-9bea-101bf5507318)
 
 
              
