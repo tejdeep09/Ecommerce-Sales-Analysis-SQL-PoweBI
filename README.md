@@ -148,5 +148,7 @@ Aspiring Data Analyst | SQL | Power BI
 
 
 
+    ![IMAGE ALT](C:\Users\Manju Bhargavi\OneDrive\Desktop\Commerce sales dashboard.jpeg)
+
 
              
